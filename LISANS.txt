@@ -1,0 +1,17 @@
+Sofora test list. All titles are open movies and belong to their owners.
+
+Big Buck Bunny (2008): Blender Foundation, CC BY 3.0. https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4
+Sintel (2010): Blender Foundation, CC BY 3.0. https://archive.org/download/Sintel/sintel-2048-stereo_512kb.mp4
+Tears of Steel (2012): Blender Foundation, CC BY 3.0. https://archive.org/download/Tears-of-Steel/tears_of_steel_720p.mp4
+Elephants Dream (2006): Blender Foundation, CC BY 3.0. https://archive.org/download/ElephantsDream/ed_1024_512kb.mp4
+Cosmos Laundromat (2015): Blender Foundation, CC BY 4.0. https://archive.org/download/CosmosLaundromatFirstCycle/Cosmos%20Laundromat%20-%20First%20Cycle%20%281080p%29.mp4
+Sprite Fright (2021): Blender Studio, CC BY 4.0. https://archive.org/download/sprite-fright/Sprite%20Fright%20-%20Open%20Movie%20by%20Blender%20Studio-804p.mp4
+Wing It! (2023): Blender Studio, CC BY 4.0. https://archive.org/download/wing_it/wing_it.mp4
+Hero (2018): Blender Studio, CC BY 4.0. https://archive.org/download/hero_20260106/hero.mp4
+Caminandes S01E01 Llama Drama: Pablo Vazquez, Blender Foundation, CC BY 3.0. https://archive.org/download/Caminandes1LlamaDrama/01_llama_drama_1080p.mp4
+Caminandes S01E02 Gran Dillama: Pablo Vazquez, Blender Foundation, CC BY 3.0. https://archive.org/download/Caminandes2GranDillama/02_gran_dillama_1080p.mp4
+Caminandes S01E03 Llamigos: Blender Foundation, CC BY 3.0. https://archive.org/download/CaminandesLlamigos/Caminandes_%20Llamigos-1080p.mp4
+Deneme kanalı: Mux, Blender Foundation, Mux deneme yayını (Big Buck Bunny, CC BY 3.0). https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+
+Poster images are single frames taken from the films above, with the title added.
+https://creativecommons.org/licenses/by/3.0/ https://creativecommons.org/licenses/by/4.0/

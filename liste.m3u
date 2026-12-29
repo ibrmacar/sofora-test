@@ -1,0 +1,25 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="https://ibrmacar.github.io/sofora-test/big-buck-bunny.jpg" group-title="Kısa filmler",Big Buck Bunny (2008)
+https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4
+#EXTINF:-1 tvg-logo="https://ibrmacar.github.io/sofora-test/sintel.jpg" group-title="Kısa filmler",Sintel (2010)
+https://archive.org/download/Sintel/sintel-2048-stereo_512kb.mp4
+#EXTINF:-1 tvg-logo="https://ibrmacar.github.io/sofora-test/tears-of-steel.jpg" group-title="Kısa filmler",Tears of Steel (2012)
+https://archive.org/download/Tears-of-Steel/tears_of_steel_720p.mp4
+#EXTINF:-1 tvg-logo="https://ibrmacar.github.io/sofora-test/elephants-dream.jpg" group-title="Kısa filmler",Elephants Dream (2006)
+https://archive.org/download/ElephantsDream/ed_1024_512kb.mp4
+#EXTINF:-1 tvg-logo="https://ibrmacar.github.io/sofora-test/cosmos-laundromat.jpg" group-title="Animasyon",Cosmos Laundromat (2015)
+https://archive.org/download/CosmosLaundromatFirstCycle/Cosmos%20Laundromat%20-%20First%20Cycle%20%281080p%29.mp4
+#EXTINF:-1 tvg-logo="https://ibrmacar.github.io/sofora-test/sprite-fright.jpg" group-title="Animasyon",Sprite Fright (2021)
+https://archive.org/download/sprite-fright/Sprite%20Fright%20-%20Open%20Movie%20by%20Blender%20Studio-804p.mp4
+#EXTINF:-1 tvg-logo="https://ibrmacar.github.io/sofora-test/wing-it.jpg" group-title="Animasyon",Wing It! (2023)
+https://archive.org/download/wing_it/wing_it.mp4
+#EXTINF:-1 tvg-logo="https://ibrmacar.github.io/sofora-test/hero.jpg" group-title="Animasyon",Hero (2018)
+https://archive.org/download/hero_20260106/hero.mp4
+#EXTINF:-1 tvg-logo="https://ibrmacar.github.io/sofora-test/caminandes.jpg" group-title="Animasyon diziler",Caminandes S01E01 Llama Drama
+https://archive.org/download/Caminandes1LlamaDrama/01_llama_drama_1080p.mp4
+#EXTINF:-1 tvg-logo="https://ibrmacar.github.io/sofora-test/caminandes.jpg" group-title="Animasyon diziler",Caminandes S01E02 Gran Dillama
+https://archive.org/download/Caminandes2GranDillama/02_gran_dillama_1080p.mp4
+#EXTINF:-1 tvg-logo="https://ibrmacar.github.io/sofora-test/caminandes.jpg" group-title="Animasyon diziler",Caminandes S01E03 Llamigos
+https://archive.org/download/CaminandesLlamigos/Caminandes_%20Llamigos-1080p.mp4
+#EXTINF:-1 group-title="Deneme kanalları",Deneme kanalı
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
